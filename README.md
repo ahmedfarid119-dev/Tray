@@ -1,15 +1,18 @@
-<img width="1598" height="1559" alt="image" src="https://github.com/user-attachments/assets/3b49cc39-4b91-4a98-bf25-48deed130e57" /># Tray
+# Tray
 
 A modern web platform built with a strong focus on smooth user experience (UX), clean visual hierarchy, and responsive UI design across all devices.
 
 🔗 **Live Demo:** [Visit Tray](https://tray.sa/)
 
 ## 🖼️ Screenshots
-> <img width="1596" height="1486" alt="Pic3" src="https://github.com/user-attachments/assets/74b19948-b704-437b-9401-961abe6b14ba" />
-<img width="1599" height="1307" alt="Pic12" src="https://github.com/user-attachments/assets/263f068f-4f62-432e-a0ad-be1c0288a3b8" />
-<img width="1599" height="774" alt="Pic10" src="https://github.com/user-attachments/assets/590cdab3-ad03-4948-9af2-c7d1f39cc319" />
-<img width="1599" height="1234" alt="Pic8" src="https://github.com/user-attachments/assets/c99a48c8-bc93-4866-a56e-815e96832691" />
-<img width="1598" height="1559" alt="Pic7 (2)" src="https://github.com/user-attachments/assets/dbbe9eea-8a11-44d6-90fe-bf5848d594c1" />
+> <img width="1596" height="1486" alt="Pic3" src="https://github.com/user-attachments/assets/1a176998-e8a0-4f98-9ccc-2f5694465104" />
+<img width="1598" height="1559" alt="Pic7 (2)" src="https://github.com/user-attachments/assets/57b975a8-40f8-4119-91a1-b93e7597c395" />
+<img width="1599" height="1307" alt="Pic12" src="https://github.com/user-attachments/assets/414c15eb-6392-4c30-a911-3dce36af9584" />
+<img width="1599" height="1234" alt="Pic8" src="https://github.com/user-attachments/assets/350d7585-54fa-4a0a-8ecc-7cfd74842114" />
+<img width="1599" height="774" alt="Pic10" src="https://github.com/user-attachments/assets/8901a87a-a5ed-4a2a-a95e-ce5d5c32545e" />
+
+
+
 
 
 
